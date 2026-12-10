@@ -56,6 +56,6 @@
 
 ## 📫 Contato
 
-<a href="https://www.linkedin.com/in/leo-cast-a65948337/" target="_blank">
+<a href="https://www.linkedin.com/in/leonardo-rodrigues-a65948337/">
   <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
